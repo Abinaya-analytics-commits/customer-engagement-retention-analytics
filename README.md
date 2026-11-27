@@ -132,6 +132,10 @@ Based on the analysis:
 - High-value disengaged customer identification
 - Research report
 - Streamlit dashboard
+- [Executive Summary](EXECUTIVE_SUMMARY.md)
+- [Detailed Research Report](Customer_Engagement_Product_Utilization_Research_Report_No_Cover.docx)
+- [Google Colab Analysis Notebook](Customer_Engagement_Retention_Analytics.ipynb)
+- [Live Streamlit Dashboard](https://customer-engagement-retention-analytics-lxshywqc5tnce3r2rx6rng.streamlit.app/)
 
 ## Limitations
 
@@ -145,4 +149,4 @@ Based on the analysis:
 
 The analysis highlights the importance of customer engagement and relationship depth in understanding retention patterns. Inactive customers and high-balance disengaged customers represent important segments for targeted retention strategies.
 
-The findings can
+The findings can help banking stakeholders better understand customer behaviour and make more informed decisions about engagement initiatives.
